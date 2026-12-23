@@ -1,6 +1,6 @@
 # Hi, I'm Nour Hamdy 👋
 
-Second-year Communication Technology student at Suez Canal University (Egyptian Chinese College for Applied Technology), building a career in **cybersecurity and networking**, with a focus on becoming a **Network Penetration Tester**.
+Second-year Communication Technology student at Suez Canal University ECCAT(Egyptian Chinese College for Applied Technology), building a career in **cybersecurity and networking**, with a focus on becoming a **Network Penetration Tester**.
 
 ## 🎯 Goals
 - Become a Network Penetration Tester
