@@ -12,7 +12,7 @@ Second-year Communication Technology student at Suez Canal University ECCAT(Egyp
 - **Linux:** command line and system basics
 - **Python:** scripting and automation
 - **Cybersecurity:** core concepts, vulnerabilities, and ethical hacking fundamentals
-- **Coursework:** electronics, mathematics, and computer science
+- **Coursework:** communication systems,electronics, mathematics, and computer science
 
 
 ## 📂 Projects
